@@ -1,8 +1,8 @@
 class Taptype < Formula
   desc "Terminal typing dojo (LEARN) & minimal speed test (PRACTICE)"
   homepage "https://github.com/rhymezip/TapType"
-  url "https://files.pythonhosted.org/packages/source/t/taptype/taptype-1.2.0.tar.gz"
-  sha256 "9461f14b25a1a9f0401bc402bd6f203c77242a402e41cf77b056959e3c83708d"
+  url "https://files.pythonhosted.org/packages/source/t/taptype/taptype-1.2.1.tar.gz"
+  sha256 "7db01ee3d5c546b2d985b91f434fe4ec0b789b9d70907a65ca666beadc4c20a4"
   license "MIT"
 
   livecheck do
